@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dbowtl37frga8"]
+
+[ext_resource type="PackedScene" uid="uid://x4beqg0877eh" path="res://duck.tscn" id="1_35c63"]
+[ext_resource type="PackedScene" uid="uid://bj8vx82r7rn2t" path="res://models/ducks/godot.blend" id="2_35c63"]
+
+[node name="duck" unique_id=1962709608 instance=ExtResource("1_35c63")]
+
+[node name="godot" parent="." index="1" unique_id=87136999 instance=ExtResource("2_35c63")]

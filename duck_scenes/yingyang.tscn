@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b60waph1vp4ue"]
+
+[ext_resource type="PackedScene" uid="uid://x4beqg0877eh" path="res://duck.tscn" id="1_2mgh4"]
+[ext_resource type="PackedScene" uid="uid://dil20yibx4jah" path="res://models/ducks/yingyang.blend" id="2_2mgh4"]
+
+[node name="duck" unique_id=1962709608 instance=ExtResource("1_2mgh4")]
+
+[node name="yingyang" parent="." index="1" unique_id=1231803002 instance=ExtResource("2_2mgh4")]

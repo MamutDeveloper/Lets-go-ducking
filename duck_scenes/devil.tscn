@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ber07boia2wbd"]
+
+[ext_resource type="PackedScene" uid="uid://x4beqg0877eh" path="res://duck.tscn" id="1_nhiur"]
+[ext_resource type="PackedScene" uid="uid://repeo5iv2wy0" path="res://models/ducks/devil.blend" id="2_nhiur"]
+
+[node name="duck" unique_id=1962709608 instance=ExtResource("1_nhiur")]
+
+[node name="devil" parent="." index="1" unique_id=2114094862 instance=ExtResource("2_nhiur")]

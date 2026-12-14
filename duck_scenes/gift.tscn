@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bmviauf8bufn1"]
+
+[ext_resource type="PackedScene" uid="uid://x4beqg0877eh" path="res://duck.tscn" id="1_6o10g"]
+[ext_resource type="PackedScene" uid="uid://ccteij7gcfg5n" path="res://models/ducks/gift.blend" id="2_6o10g"]
+
+[node name="duck" unique_id=1962709608 instance=ExtResource("1_6o10g")]
+
+[node name="gift" parent="." index="1" unique_id=1153749788 instance=ExtResource("2_6o10g")]

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://byc6udvtku8h6"]
+
+[ext_resource type="PackedScene" uid="uid://x4beqg0877eh" path="res://duck.tscn" id="1_kx167"]
+[ext_resource type="PackedScene" uid="uid://ca2uul0wxfhtf" path="res://models/ducks/tophat.blend" id="2_kx167"]
+
+[node name="duck" unique_id=1962709608 instance=ExtResource("1_kx167")]
+
+[node name="tophat" parent="." index="1" unique_id=38425201 instance=ExtResource("2_kx167")]

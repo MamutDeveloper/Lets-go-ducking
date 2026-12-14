@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c741lugjhwuo"]
+
+[ext_resource type="PackedScene" uid="uid://x4beqg0877eh" path="res://duck.tscn" id="1_xugia"]
+[ext_resource type="PackedScene" uid="uid://c6hxb6njny2jx" path="res://models/ducks/robber.blend" id="2_xugia"]
+
+[node name="duck" unique_id=1962709608 instance=ExtResource("1_xugia")]
+
+[node name="robber" parent="." index="1" unique_id=1366994267 instance=ExtResource("2_xugia")]

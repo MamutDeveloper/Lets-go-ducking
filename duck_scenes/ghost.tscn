@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bbttwwmjcyonq"]
+
+[ext_resource type="PackedScene" uid="uid://x4beqg0877eh" path="res://duck.tscn" id="1_wmhd4"]
+[ext_resource type="PackedScene" uid="uid://x12maogyn82j" path="res://models/ducks/ghost.blend" id="2_wmhd4"]
+
+[node name="duck" unique_id=1962709608 instance=ExtResource("1_wmhd4")]
+
+[node name="ghost" parent="." index="1" unique_id=1664527183 instance=ExtResource("2_wmhd4")]

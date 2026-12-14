@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://0dd6w7lkc4fj"]
+
+[ext_resource type="PackedScene" uid="uid://x4beqg0877eh" path="res://duck.tscn" id="1_ttaro"]
+[ext_resource type="PackedScene" uid="uid://cath4vpyma5gj" path="res://models/ducks/mushroom.blend" id="2_ttaro"]
+
+[node name="duck" unique_id=1962709608 instance=ExtResource("1_ttaro")]
+
+[node name="mushroom" parent="." index="1" unique_id=590986864 instance=ExtResource("2_ttaro")]

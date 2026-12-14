@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c4e8dp5xbfng2"]
+
+[ext_resource type="PackedScene" uid="uid://x4beqg0877eh" path="res://duck.tscn" id="1_y2ibi"]
+[ext_resource type="PackedScene" uid="uid://cifgcj3qxi412" path="res://models/ducks/longneck.blend" id="2_y2ibi"]
+
+[node name="duck" unique_id=1962709608 instance=ExtResource("1_y2ibi")]
+
+[node name="longneck" parent="." index="1" unique_id=702031477 instance=ExtResource("2_y2ibi")]

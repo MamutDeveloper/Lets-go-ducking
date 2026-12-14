@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://x4beqg0877eh"]
+
+[ext_resource type="Script" uid="uid://cgt47y8c67cpq" path="res://script/duck.gd" id="1_r8k62"]
+[ext_resource type="AudioStream" uid="uid://c6wi43ecfoox7" path="res://sound/1.mp3" id="2_mdkxe"]
+[ext_resource type="AudioStream" uid="uid://dmrurv8oogdng" path="res://sound/2.mp3" id="3_atlr6"]
+[ext_resource type="AudioStream" uid="uid://w01nuws17bok" path="res://sound/3.mp3" id="4_i4v4m"]
+[ext_resource type="AudioStream" uid="uid://cpwn2qdjyphiy" path="res://sound/4.mp3" id="5_qq1a0"]
+[ext_resource type="AudioStream" uid="uid://bwqe3y4hvwext" path="res://sound/5.mp3" id="6_p0krh"]
+[ext_resource type="AudioStream" uid="uid://beqqg4deyrprx" path="res://sound/6.mp3" id="7_0dna1"]
+[ext_resource type="AudioStream" uid="uid://dxbgodx2t0cvm" path="res://sound/7.mp3" id="8_vajh5"]
+[ext_resource type="AudioStream" uid="uid://bxejrl3lm7dmi" path="res://sound/8.mp3" id="9_olxia"]
+[ext_resource type="AudioStream" uid="uid://ho2nx1jd1bn3" path="res://sound/9.mp3" id="10_djmc8"]
+[ext_resource type="AudioStream" uid="uid://tigdpngaenfa" path="res://sound/10.mp3" id="11_0dw4v"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_i4f25"]
+margin = 0.01
+height = 0.049712524
+radius = 0.025
+
+[node name="duck" type="RigidBody3D" unique_id=1962709608 groups=["duck"]]
+collision_layer = 4
+collision_mask = 7
+axis_lock_angular_x = true
+axis_lock_angular_z = true
+gravity_scale = 0.2
+can_sleep = false
+script = ExtResource("1_r8k62")
+sounds = Array[AudioStreamMP3]([ExtResource("2_mdkxe"), ExtResource("3_atlr6"), ExtResource("4_i4v4m"), ExtResource("5_qq1a0"), ExtResource("6_p0krh"), ExtResource("7_0dna1"), ExtResource("8_vajh5"), ExtResource("9_olxia"), ExtResource("10_djmc8"), ExtResource("11_0dw4v")])
+
+[node name="Collision" type="CollisionShape3D" parent="." unique_id=1703703889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.013717957, 0)
+shape = SubResource("CylinderShape3D_i4f25")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=975803369]
+volume_db = -0.465
+
+[node name="quack" type="Timer" parent="." unique_id=458892726]
+wait_time = 30.0
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="quack" to="." method="_on_quack_timeout"]

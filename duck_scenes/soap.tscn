@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://chh67k2xogkks"]
+
+[ext_resource type="PackedScene" uid="uid://x4beqg0877eh" path="res://duck.tscn" id="1_5rwpp"]
+[ext_resource type="PackedScene" uid="uid://chl4y78mowd18" path="res://models/ducks/soap.blend" id="2_5rwpp"]
+
+[node name="duck" unique_id=1962709608 instance=ExtResource("1_5rwpp")]
+
+[node name="soap" parent="." index="1" unique_id=81681125 instance=ExtResource("2_5rwpp")]
